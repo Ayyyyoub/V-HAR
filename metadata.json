@@ -1,0 +1,7 @@
+{
+  "name": "V-HAR: Video Human Activity Recognition",
+  "description": "Une plateforme complète pour l'analyse et la reconnaissance des activités humaines (HAR) basée sur le dataset Kinetics-400, incluant un rapport académique, une présentation de projet et une interface de test en temps réel.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
